@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets and uploaded photos
+.env
+.env.*
+public/uploads/

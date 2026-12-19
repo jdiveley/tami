@@ -1,8 +1,9 @@
 import { useParams, Link, Navigate } from 'react-router-dom'
-import { posts } from '../data/posts'
+import { useData } from '../context/DataContext'
 import styles from './BlogPost.module.css'
 
 export default function BlogPost() {
+  const { posts } = useData()
   const { slug } = useParams()
   const post = posts.find(p => p.slug === slug)
 
@@ -32,7 +33,7 @@ export default function BlogPost() {
             <div className={styles.authorAvatar}>TT</div>
             <div>
               <strong>Tami Titheridge</strong>
-              <span>CX Geek · Based in Australia</span>
+              <span>Experience Designer · Based in Australia</span>
             </div>
           </div>
         </div>
@@ -74,7 +75,7 @@ export default function BlogPost() {
             <div className={styles.authorCardAvatar}>TT</div>
             <h3>Tami Titheridge</h3>
             <p>
-              CX Geek with a flair for Experience Thinking and Customer Success.
+              Experience designer with a flair for Experience Thinking and Customer Success.
               Helping startups design experiences that people love.
             </p>
             <div className={styles.authorLinks}>

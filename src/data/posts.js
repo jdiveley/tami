@@ -1,27 +1,27 @@
 export const posts = [
   {
-    slug: 'greetings-from-a-fellow-cx-geek',
-    title: 'Greetings From a Fellow CX Geek',
+    slug: 'greetings-from-a-fellow-experience-geek',
+    title: 'Greetings From a Fellow Experience Geek',
     date: 'October 15, 2018',
-    categories: ['CX', 'Customer Experience'],
+    categories: ['Customer Experience'],
     excerpt:
-      'Welcome to my little corner of the internet. I\'m Tami — a self-proclaimed CX Geek with a flair for Experience Thinking (XT) and Customer Success (CS). Just a trendy way of saying that I get paid to create awesome experiences for people.',
+      'Welcome to my little corner of the internet. I\'m Tami — an experience designer with a flair for Experience Thinking (XT) and Customer Success (CS). Just a trendy way of saying that I get paid to create awesome experiences for people.',
     content: `
-Welcome to my little corner of the internet. I'm Tami — a self-proclaimed CX Geek with a flair for Experience Thinking (XT) and Customer Success (CS). Just a trendy way of saying that I get paid to create awesome experiences for people.
+Welcome to my little corner of the internet. I'm Tami — an experience designer with a flair for Experience Thinking (XT) and Customer Success (CS). Just a trendy way of saying that I get paid to create awesome experiences for people.
 
 I love working with early-stage startups, helping them to grow by designing and executing awesome customer experiences and customer success strategies.
 
-So why a blog? Honestly, I've been wanting to write about CX for a while now. There's so much noise in this space — everyone is talking about customer experience, but very few companies are actually doing it well. I want to cut through that noise and share what I've learned working in the trenches.
+So why a blog? Honestly, I've been wanting to write about customer experience for a while now. There's so much noise in this space — everyone is talking about customer experience, but very few companies are actually doing it well. I want to cut through that noise and share what I've learned working in the trenches.
 
 I'll be writing about:
 - Customer Experience strategy and design
 - Customer Success in the startup world
 - Experience Thinking (XT) — a discipline I'm deeply passionate about
-- Real-world lessons from leading CX teams
+- Real-world lessons from leading customer experience teams
 
 I'm not here to give you theory. I'm here to give you practical, actionable insights from someone who has lived and breathed customer experience every day.
 
-So grab a coffee (I certainly will be), and let's talk CX.
+So grab a coffee (I certainly will be), and let's talk customer experience.
     `.trim(),
   },
   {
@@ -42,15 +42,15 @@ It looks like your engineering team asking "how will this impact the customer?" 
 
 Customer centricity is a culture, and culture comes from the top.
 
-**The problem with siloing CX**
+**The problem with siloing customer experience**
 
-When you put customer experience in a box — a team, a department, a role — you're implicitly telling the rest of the business that CX is someone else's problem. And that is where the rot sets in.
+When you put customer experience in a box — a team, a department, a role — you're implicitly telling the rest of the business that customer experience is someone else's problem. And that is where the rot sets in.
 
-I've worked with companies where the CX team was brilliant, but they were fighting a losing battle because the product team was shipping features customers didn't want, the sales team was over-promising, and leadership wasn't listening to the data.
+I've worked with companies where the customer experience team was brilliant, but they were fighting a losing battle because the product team was shipping features customers didn't want, the sales team was over-promising, and leadership wasn't listening to the data.
 
 **So what do you do?**
 
-Start by making CX metrics everyone's metrics. Not just the CX team's NPS score. Everyone's OKRs. Everyone's bonuses. Everyone's responsibility.
+Start by making customer experience metrics everyone's metrics. Not just the customer experience team's NPS score. Everyone's OKRs. Everyone's bonuses. Everyone's responsibility.
 
 Share customer stories across the business. Make it real. Make it human. Show people the impact of their work on actual customers.
 
@@ -75,17 +75,17 @@ Customer experience is a long-term investment. Full stop.
 
 I've seen companies implement a chatbot thinking it will solve their support issues. It doesn't — it just moves the frustration around. I've seen companies run an NPS survey once a year and wonder why their numbers don't improve. I've seen companies hire a Chief Customer Officer and give them no budget and no authority.
 
-These are all shortcuts. And shortcuts in CX don't just fail — they actively make things worse, because they signal to your customers (and your team) that you're not really serious about this.
+These are all shortcuts. And shortcuts in customer experience don't just fail — they actively make things worse, because they signal to your customers (and your team) that you're not really serious about this.
 
 **What long-term investment looks like**
 
 It means building feedback loops that are continuous, not periodic. It means investing in the tools and systems that give you a complete picture of the customer journey. It means training every person in your organisation on what great customer experience looks like.
 
-And it means being patient. Real improvements in CX take time to show up in your metrics. The compounding effect of consistent, thoughtful investment in customer experience is enormous — but it doesn't happen overnight.
+And it means being patient. Real improvements in customer experience take time to show up in your metrics. The compounding effect of consistent, thoughtful investment in customer experience is enormous — but it doesn't happen overnight.
 
 **The ROI is real**
 
-Here's the thing: the return on CX investment is massive. Customer retention is dramatically cheaper than acquisition. Word of mouth from delighted customers is worth more than any marketing campaign. And customers who feel genuinely valued spend more.
+Here's the thing: the return on customer experience investment is massive. Customer retention is dramatically cheaper than acquisition. Word of mouth from delighted customers is worth more than any marketing campaign. And customers who feel genuinely valued spend more.
 
 But you have to be willing to play the long game.
 
@@ -137,7 +137,6 @@ I hope they help you as much as they helped me.
 
 export const categories = [
   'Experience Design',
-  'CX',
   'Customer Experience',
   'Customer Success',
   'Experience Thinking',

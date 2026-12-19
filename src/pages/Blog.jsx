@@ -1,9 +1,10 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { posts, categories } from '../data/posts'
+import { useData } from '../context/DataContext'
 import styles from './Blog.module.css'
 
 export default function Blog() {
+  const { posts, categories } = useData()
   const [activeCategory, setActiveCategory] = useState(null)
 
   const filtered = activeCategory
@@ -15,7 +16,7 @@ export default function Blog() {
       <div className={styles.pageHero}>
         <div className={styles.pageHeroInner}>
           <p className={styles.eyebrow}>Writing</p>
-          <h1 className={styles.pageTitle}>The CX Blog</h1>
+          <h1 className={styles.pageTitle}>The Blog</h1>
           <p className={styles.pageSub}>
             Thoughts on customer experience, customer success, and experience thinking
             — from someone who lives and breathes it every day.

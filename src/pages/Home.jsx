@@ -1,8 +1,6 @@
 import { useRef } from 'react'
 import tamiPhoto from '../assets/tami.avif'
-import { work } from '../data/work'
-import { testimonials } from '../data/testimonials'
-import { platforms } from '../data/platforms'
+import { useData } from '../context/DataContext'
 import styles from './Home.module.css'
 
 function Chevron() {
@@ -16,6 +14,7 @@ function Chevron() {
 }
 
 export default function Home() {
+  const { hero, work, testimonials, platforms } = useData()
   const contactRef = useRef(null)
 
   function handleSubmit(e) {
@@ -29,20 +28,25 @@ export default function Home() {
 
       {/* ── Hero ── */}
       <section className={styles.hero}>
-        <h1 className={styles.greeting}>Hi there,<br />I'm Tami :)</h1>
+        <h1 className={styles.greeting}>
+          {hero.greeting.split('\n').map((line, i, arr) => (
+            <span key={i}>{line}{i < arr.length - 1 && <br />}</span>
+          ))}
+        </h1>
         <Chevron />
         <div className={styles.photoWrap}>
-          <img src={tamiPhoto} alt="Tami Titheridge" className={styles.photo} />
+          <img src={hero.photoUrl || tamiPhoto} alt="Tami Titheridge" className={styles.photo} />
         </div>
         <h1 className={styles.heroTitle}>
-          I'm a leader in{' '}
-          <span className={styles.underline}>experience<br />design</span>
-          {' '}& <span className={styles.underline}>customer success!</span>
+          {hero.titlePre}{' '}
+          <span className={styles.underline}>
+            {hero.underline1.split('\n').map((line, i, arr) => (
+              <span key={i}>{line}{i < arr.length - 1 && <br />}</span>
+            ))}
+          </span>
+          {' '}& <span className={styles.underline}>{hero.underline2}</span>
         </h1>
-        <p className={styles.heroSub}>
-          I love working with early stage startups, helping them to grow by designing and leading
-          Customer Success and Product Success strategies for the post-sales customer life cycle.
-        </p>
+        <p className={styles.heroSub}>{hero.sub}</p>
         <Chevron />
       </section>
 
