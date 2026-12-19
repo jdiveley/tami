@@ -65,7 +65,9 @@ app.get('/api/data/:section', (req, res) => {
   }
 })
 
-app.put('/api/data/:section', requireAuth, (req, res) => {
+// Saves have their own address so Cloudflare Access can protect them;
+// /api/data has to stay public for visitors.
+app.put('/api/save/:section', requireAuth, (req, res) => {
   if (!ALLOWED.has(req.params.section)) return res.status(400).end()
   try {
     fs.mkdirSync(DATA_DIR, { recursive: true })

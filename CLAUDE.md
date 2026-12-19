@@ -32,11 +32,11 @@ Content is stored in two layers that are merged at runtime:
 
 ### Express API (`server.js`)
 
-Handles admin writes only — reads go straight to the static JSON files. Protected routes require `X-Admin-Password` header matching `ADMIN_PASSWORD` in `.env`. Sections are allowlisted: `hero`, `work`, `testimonials`, `platforms`, `posts`. Photo uploads land in `public/uploads/tami-photo.{ext}`.
+Handles admin writes only — reads go straight to the static JSON files. Protected routes require `X-Admin-Password` header matching `ADMIN_PASSWORD` in `.env`. Sections are allowlisted: `hero`, `work`, `testimonials`, `platforms`, `posts`. On the live site, Cloudflare Access also guards `/admin`, `/api/auth`, `/api/change-password`, `/api/photo` and `/api/save`. **Any new admin endpoint must be added to that Access app**; `/api/data` stays public and read-only. Photo uploads land in `public/uploads/tami-photo.{ext}`.
 
 ### Admin panel (`/admin`)
 
-Password stored in `sessionStorage`. Navbar and Footer are hidden on `/admin`. Each section has its own editor component in `Admin.jsx` with a `SaveBar` that tracks dirty state. Saving calls `PUT /api/data/{section}` and immediately updates the React context on success.
+Password stored in `sessionStorage`. Navbar and Footer are hidden on `/admin`. Each section has its own editor component in `Admin.jsx` with a `SaveBar` that tracks dirty state. Saving calls `PUT /api/save/{section}` and immediately updates the React context on success.
 
 ### Routes
 

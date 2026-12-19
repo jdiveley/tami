@@ -627,7 +627,7 @@ export default function Admin() {
   async function handleSave(section, data) {
     setSaving(true)
     try {
-      const res = await fetch(`/api/data/${section}`, {
+      const res = await fetch(`/api/save/${section}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json', 'X-Admin-Password': password },
         body: JSON.stringify(data),
@@ -639,7 +639,7 @@ export default function Admin() {
         showToast('Save failed', false)
       }
     } catch {
-      showToast('Save failed — is the API server running?', false)
+      showToast('Save failed. Open this page in a new tab to sign in again, then save here.', false)
     }
     setSaving(false)
   }
